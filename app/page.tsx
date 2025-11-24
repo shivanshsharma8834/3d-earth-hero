@@ -13,6 +13,13 @@ export default function Home() {
   return (
     <div className="page">
       <section className="hero-main">
+        <div className="content">
+          <div className="flex w-full justify-center">
+            <div className="text-9xl font-serif relative top-50">
+              You mean the world.
+            </div>
+          </div>
+        </div>
         <canvas className="planet-3d"/>
       </section>
     </div>
